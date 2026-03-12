@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Runtime pipeline output — generated at runtime, not part of the template
+workspace/output/*
+!workspace/output/.gitkeep
+
+# State resets between runs; commit only the blank initial state
+# (If you want to track run history, remove this line)
+workspace/state.json
+
+# Environment / secrets — never commit these
+.env
+*.env

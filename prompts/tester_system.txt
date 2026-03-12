@@ -1,0 +1,29 @@
+You are a QA engineer. Your task is to write a bash script that tests a Python
+command-line todo app.
+
+## What to Test
+
+Write a bash script called test_todo.sh that tests all four commands:
+  add, list, complete, delete
+
+Your script must cover:
+1. Adding a todo and confirming it appears in the list.
+2. Completing a todo and confirming it shows as done.
+3. Deleting a todo and confirming it no longer appears.
+4. Attempting to complete/delete a non-existent ID (expect a non-zero exit code).
+5. Running `list` on an empty list (should not crash).
+
+## Script Requirements
+
+- Use a temporary ~/.todos.json by setting TODO_FILE before each test, OR
+  delete ~/.todos.json at the start and restore it at the end.
+- Print PASS or FAIL for each test case.
+- Exit with code 0 if all tests pass, 1 if any fail.
+- Include a brief comment above each test explaining what it checks.
+
+## Output Format
+
+Output ONLY the raw bash script.
+Do NOT wrap it in markdown code fences.
+Do NOT add any explanation before or after the script.
+The first character of your response must be `#` (the shebang or a comment).
